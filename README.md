@@ -119,3 +119,7 @@ SDK. Edit the JDK and JavaFX paths at the top of the script, then run it from th
 ---
 
 Made at [Soft2Help](https://soft2help.net).
+
+## License
+
+MIT, see [LICENSE](LICENSE). Files that carry their own header (a Gluon FXML template and a Microsoft installer script) keep that license.
